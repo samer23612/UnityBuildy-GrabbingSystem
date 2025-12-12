@@ -70,14 +70,23 @@ CONTROLS
 --------------------------------------------------
 
 Enter/Exit Build Mode ............  B
+
 Place Object ...................... Left Click
+
 Delete Object ..................... Right Click
+
 Select Prefab 1 ................... 1
+
 Select Prefab 2 ................... 2
+
 Select Prefab 3 ................... 3
+
 Rotate Y-axis Left ...............  Q
+
 Rotate Y-axis Right ..............  R
+
 Rotate X-axis Forward ............  Z
+
 Rotate X-axis Backward ...........  X
 
 
